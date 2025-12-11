@@ -1,0 +1,71 @@
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\ToolDrawMapKPAH.exe.config
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\ToolDrawMapKPAH.exe
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\ToolDrawMapKPAH.pdb
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Form1.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Properties.Resources.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.csproj.GenerateResource.cache
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.exe
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.pdb
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\UnityEngine.dll
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.test.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.csproj.CopyComplete
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.g.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.LoadForm.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Usercontrols.ButtonTool.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Usercontrols.TipButton.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Usercontrols.ContactPanel.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.EditImage.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.RenameForm.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.ResizeForm.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.dll
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.Imaging.dll
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.Math.dll
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.xml
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.Imaging.xml
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.Math.xml
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.reductPixel.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.cropimage.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Usercontrols.TreeItem.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.DrawMob.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Usercontrols.MobItem.resources
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Admin\Documents\Visual Studio 2022\Project\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.HuongDan.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\ToolDrawMapKPAH.exe.config
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\ToolDrawMapKPAH.exe
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\ToolDrawMapKPAH.pdb
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.dll
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.Imaging.dll
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.Math.dll
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\Newtonsoft.Json.dll
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\UnityEngine.dll
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.xml
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.Imaging.xml
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\AForge.Math.xml
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\bin\Debug\Newtonsoft.Json.xml
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.g.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.cropimage.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.DrawMob.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.EditImage.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.HuongDan.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.reductPixel.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.RenameForm.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.ResizeForm.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Usercontrols.ButtonTool.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Form1.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.LoadForm.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Properties.Resources.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.test.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Usercontrols.ContactPanel.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Usercontrols.MobItem.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Usercontrols.TipButton.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.Usercontrols.TreeItem.resources
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.csproj.GenerateResource.cache
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDraw.DCBE9677.Up2Date
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.exe
+C:\Users\admin\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.pdb
+C:\Users\ADMIN\Desktop\ToolDrawMapKPAH\ToolDrawMapKPAH\obj\Debug\ToolDrawMapKPAH.exe.config
